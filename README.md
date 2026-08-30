@@ -12,11 +12,11 @@ This repository includes all the Simulink test case and Hardware-in-the Loop (HI
 
 ## Case 3: IEEE39 bus system.
 For Case 3, the system data is included in "IEEE39data_UGFandGFM.m".
-<img width="800"  alt="UGFMLIEEE39" src="https://github.com/user-attachments/assets/03276c55-7745-4c46-96cf-446d811e81e9" />
+<img width="600"  alt="UGFMLIEEE39" src="https://github.com/user-attachments/assets/03276c55-7745-4c46-96cf-446d811e81e9" />
 
 # HIL Test
 The HIL PLECS simulation file is also included in "HIL_UGFMLPredictAIO.plecs". It can be either run in local PC or in PLECS RT box.
-<img width="800" alt="HILdiagram (2)" src="https://github.com/user-attachments/assets/5e1235db-18b6-455d-bf26-d30cc67c8edd" />
+<img width="600" alt="HILdiagram (2)" src="https://github.com/user-attachments/assets/5e1235db-18b6-455d-bf26-d30cc67c8edd" />
 
 
 Please refer to our paper for more information:
