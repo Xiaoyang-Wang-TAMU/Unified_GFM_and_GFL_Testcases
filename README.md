@@ -25,3 +25,5 @@ Xiaoyang Wang, Xin Chen. *A Unified Framework for Hybrid Grid-Forming and Grid-F
 
 
 All the Simulink cases are built based on MatLab/Simulink R2024a. For other versions 2020a-2023b are provided in the folder OtherSimulinkVersion""
+
+Note: For the simulink case, it is suggested to use the continuous simulation mode, otherwise there is a reactive power control error in the discrete mode. The reason is that the used control is in $\alpha \beta$ frame and the steady state is a limit cycle. There is a one time-step error and there is a virtual susceptance due to the current feedback. There are two solutions: 1) for the control in the  $\alpha \beta$  frame, a compensator for the control error can be added, which is used in the HIL test, PLECS simulation model. 2) use the proposed algorithm in $dq$ frame. 
